@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  direction: rtl;
+}
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #ffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+section.shegeft {
+  width: 80%;
+  margin: 50px auto;
+  background: linear-gradient(
+    225deg,
+    rgb(210, 44, 78) 0%,
+    rgb(33, 33, 33) 100%
+  );
+  border-radius: 16px;
+  display: flex;
+}
+section.shegeft > div.first {
+  padding: 12px 20px 20px 20px;
+  width: 14%;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  justify-content: space-around;
+}
+section.shegeft > div.first > img {
+  width: 64px;
+  height: 54px;
+}
+section.shegeft > div.first > div > img {
+  width: 126px;
+  height: 24px;
+}
+section.shegeft > div.first > div > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: whitesmoke;
+  font-weight: 700;
+  font-size: 18px;
+  gap: 2px;
+}
+section.shegeft > div.first > div > div > i {
+  font-style: normal;
+}
+section.shegeft > div.first > div > div > span {
+  width: 24px;
+  height: 28px;
+  display: flex;
+  justify-items: center;
+  align-items: center;
+}
+section.shegeft > div.first > button {
+  padding: 6px 20px;
+  background-color: rgb(242, 243, 245);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  border: unset;
+  color: rgb(51, 51, 51);
+}
+section.shegeft > :last-child {
+  padding: 12px 20px 20px 20px;
+  width: 86%;
+}
+
+section.shegeft div.box > a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-flow: column;
+  text-decoration: none;
+}
+section.shegeft div.box > a > img {
+  width: 164px;
+  height: 164px;
+}
+section.shegeft div.box > a > div {
+  padding: 8px;
+  padding-top: 0;
+  display: flex;
+  flex-flow: column;
+  gap: 8px;
+}
+section.shegeft div.box > a > div > p {
+  color: rgb(66, 66, 66);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 25px;
+}
+section.shegeft div.box > a > div > div {
+  display: flex;
+  flex-flow: column;
+  gap: 4px;
+}
+section.shegeft div.box > a > div > div > div:first-child {
+  display: flex;
+  justify-content: end;
+  gap: 4px;
+}
+section.shegeft div.box > a > div > div > div:first-child > span:first-child {
+  background-color: crimson;
+  color: whitesmoke;
+  padding-inline: 6px;
+  border-radius: 9999px;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+section.shegeft div.box > a > div > div > div:first-child > span:last-child {
+  color: rgb(192, 194, 197);
+  font-size: 12px;
+  font-weight: 400;
+  text-decoration: 1px solid line-through rgb(192, 194, 197);
+  padding-left: 4px;
+}
+section.shegeft div.box > a > div > div > div:last-child {
+  display: flex;
+  gap: 4px;
+  justify-content: end;
+  align-items: center;
+}
+section.shegeft div.box > a > div > div > div:last-child > img {
+  width: 14px;
+  height: 14px;
+}
+section.shegeft div.box > a > div > div > div:last-child > span {
+  color: rgb(35, 37, 78);
+  font-size: 19px;
+  font-weight: 700;
+}
+section.shegeft .swiper-wrapper > :first-child {
+  border-radius: 0 8px 8px 0;
+}
+section.shegeft .swiper-wrapper > :first-child img {
+  border-radius: 0 8px 0 0;
+}
+section.shegeft .swiper-wrapper > :last-child {
+  border-radius: 8px 0 0 8px;
+}
+section.shegeft .swiper-wrapper > :last-child img {
+  border-radius: 8px 0 0 0;
+}
